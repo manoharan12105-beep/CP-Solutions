@@ -17,6 +17,6 @@ public class Solution extends VersionControl {
                 high = mid;
         }     
 
-        return 1;
+        return -1;
     }
 }
