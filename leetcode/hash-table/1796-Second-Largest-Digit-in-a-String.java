@@ -3,18 +3,21 @@ class Solution {
         int[] digit = new int[10];
         
         for(char c : s.toCharArray()) {
-            if(Character.isDigit(c))
+            if(Character.isDigit(c)) {
                 digit[c - '0']++;
+            }
         }
 
         int lar1 = -1;
         for(int i = 9; i > -1; i--) {
+
             if(digit[i] != 0) {
+
                 if(lar1 == -1) {
                     lar1 = i;
-                } else 
+                } else {
                     return i;
-
+                }
             }
         }
 
