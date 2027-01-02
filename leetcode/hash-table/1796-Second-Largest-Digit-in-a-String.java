@@ -3,7 +3,7 @@ class Solution {
         int[] digit = new int[10];
         
         for(char c : s.toCharArray()) {
-            if(Character.isDigit(c)) {
+            if(!(c >= 'a' && c <= 'z')) {
                 digit[c - '0']++;
             }
         }
